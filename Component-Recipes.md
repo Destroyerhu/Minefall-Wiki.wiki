@@ -1,5 +1,5 @@
-[Electronic Insulation Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Electronic-Insulation-Recipe)
-AI Chip Recipe
+* [Electronic Insulation Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Electronic-Insulation-Recipe)
+* AI Chip Recipe
 * Data Core Recipe 
 * Transmitter Recipe
 * Controller Chip Recipe
