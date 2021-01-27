@@ -7,3 +7,5 @@ Again, none of these assets are mine, I just created them in minecraft, they bel
 Links:
 
 [Recipes](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Recipes)
+
+[Discord](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Discord)
