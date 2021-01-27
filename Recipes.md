@@ -1,4 +1,4 @@
-Ore/Ingot Recipes
+[Ore/Ingot Recipes](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Ingot-Ore-Recipes)
 
 Component Recipes
 
