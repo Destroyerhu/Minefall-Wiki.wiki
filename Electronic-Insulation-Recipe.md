@@ -4,6 +4,6 @@
 
 A = Wool // B = Redstone Dust // C = Redstone Torch
 
-Back
+[Back](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Component-Recipes)
 
 
