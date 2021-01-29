@@ -5,5 +5,6 @@
 * Controller Chip Recipe
 * Orbital Caller Recipe
 * Display Chip Recipe
+* Hydraulics Recipe
 
 [Back](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Recipes)
