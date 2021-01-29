@@ -4,5 +4,7 @@
 
 Titan Recipes
 
+Weapon Recipes
+
 [Back](https://github.com/Destroyerhu/Minefall-Wiki/wiki)
 
