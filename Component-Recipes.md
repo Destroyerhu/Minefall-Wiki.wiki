@@ -3,7 +3,7 @@
 * [Data Core Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Data-Core-Recipe)
 * [Transmitter Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Transmitter-Recipe)
 * [Controller Chip Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Controller-Chip-Recipe)
-* Orbital Caller Recipe
+* [Orbital Caller Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Orbital-Caller-Recipe)
 * Display Chip Recipe
 * Hydraulics Recipe
 
