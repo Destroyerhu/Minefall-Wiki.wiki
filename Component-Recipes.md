@@ -4,5 +4,6 @@
 * Transmitter Recipe
 * Controller Chip Recipe
 * Orbital Caller Recipe
+* Display Chip Recipe
 
 [Back](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Recipes)
