@@ -5,6 +5,6 @@
 * [Controller Chip Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Controller-Chip-Recipe)
 * [Orbital Caller Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Orbital-Caller-Recipe)
 * [Display Chip Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Display-Chip-Recipe)
-* Hydraulics Recipe
+* [Hydraulics Recipe](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Hydraulics-Recipe)
 
 [Back](https://github.com/Destroyerhu/Minefall-Wiki/wiki/Recipes)
